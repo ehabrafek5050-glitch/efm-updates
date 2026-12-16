@@ -1,0 +1,20 @@
+{
+  "channel": "stable",
+  "generated_at": 1797426952,
+  "generated_at_iso": "2026-12-16T13:15:52Z",
+  "latest": {
+    "mandatory": false,
+    "min_version": "",
+    "notes": "النسخة الأولى",
+    "package": {
+      "sha256": "5c17a5e24008c23ee3d75f6636fb077c1e3a19beaa79ef6b93d7dd28e583ce5d",
+      "size": 34641878,
+      "url": "pkg/1.0.0.payload.enc"
+    },
+    "released_at": "2026-12-16T13:15:52Z",
+    "version": "1.0.0"
+  },
+  "product": "efm-etabs-2019",
+  "revoked_ids": [],
+  "schema": 1
+}
