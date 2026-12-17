@@ -1,22 +1,20 @@
 {
   "channel": "stable",
-  "generated_at": 1797494236,
-  "generated_at_iso": "2026-12-17T07:57:16Z",
+  "generated_at": 1797495129,
+  "generated_at_iso": "2026-12-17T08:12:09Z",
   "latest": {
     "mandatory": false,
     "min_version": "1.0.0",
-    "notes": "New Model Preview tab (view and edit the model before export), Updates tab, and version shown in the interface. ADAPT openings import fix included.",
+    "notes": "Professional Model Preview: per-pattern load layers (Dead/Live separate), columns drawn with real sections, beams/walls with real widths, modeling tools (move, draw slab/opening/beam/wall/column, assign loads), section editing and undo/redo. Edits apply to RAM and ADAPT export.",
     "package": {
-      "sha256": "81e2151debdea5f092cbb7f36f7b7952865cfa173e4ffa080c7046509c2dfb66",
-      "size": 38551729,
-      "url": "pkg/1.0.2.payload.enc"
+      "sha256": "fc5cc40cf26bfe7e41bebc8e9b90e495e1ff753d596bacfa6a3f1d56b6ddde0c",
+      "size": 38567704,
+      "url": "pkg/1.0.3.payload.enc"
     },
-    "released_at": "2026-12-17T07:57:16Z",
-    "version": "1.0.2"
+    "released_at": "2026-12-17T08:12:09Z",
+    "version": "1.0.3"
   },
   "product": "efm-etabs-2019",
-  "revoked_ids": [
-    "393b445b31"
-  ],
+  "revoked_ids": [],
   "schema": 1
 }
