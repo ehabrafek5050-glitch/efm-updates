@@ -1,18 +1,18 @@
 {
   "channel": "stable",
-  "generated_at": 1797495129,
-  "generated_at_iso": "2026-12-17T08:12:09Z",
+  "generated_at": 1797495854,
+  "generated_at_iso": "2026-12-17T08:24:14Z",
   "latest": {
     "mandatory": false,
     "min_version": "1.0.0",
-    "notes": "Professional Model Preview: per-pattern load layers (Dead/Live separate), columns drawn with real sections, beams/walls with real widths, modeling tools (move, draw slab/opening/beam/wall/column, assign loads), section editing and undo/redo. Edits apply to RAM and ADAPT export.",
+    "notes": "Simplified professional Model Preview: one Edit/Move tool with direct dragging (move elements, drag vertices and edge midpoints, right-click to delete points), per-pattern load layers, all elements drawn with real sections, rectangle draw mode, undo/redo and keyboard shortcuts.",
     "package": {
-      "sha256": "fc5cc40cf26bfe7e41bebc8e9b90e495e1ff753d596bacfa6a3f1d56b6ddde0c",
-      "size": 38567704,
-      "url": "pkg/1.0.3.payload.enc"
+      "sha256": "19387ffada0bf909f8d815e11e296eba3f2b02587ce3813453b75ffc81fcdb5a",
+      "size": 38572614,
+      "url": "pkg/1.0.4.payload.enc"
     },
-    "released_at": "2026-12-17T08:12:09Z",
-    "version": "1.0.3"
+    "released_at": "2026-12-17T08:24:14Z",
+    "version": "1.0.4"
   },
   "product": "efm-etabs-2019",
   "revoked_ids": [],
