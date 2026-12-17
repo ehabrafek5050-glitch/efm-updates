@@ -1,20 +1,22 @@
 {
   "channel": "stable",
-  "generated_at": 1797491338,
-  "generated_at_iso": "2026-12-17T07:08:58Z",
+  "generated_at": 1797494236,
+  "generated_at_iso": "2026-12-17T07:57:16Z",
   "latest": {
-    "mandatory": true,
+    "mandatory": false,
     "min_version": "1.0.0",
-    "notes": "",
+    "notes": "New Model Preview tab (view and edit the model before export), Updates tab, and version shown in the interface. ADAPT openings import fix included.",
     "package": {
-      "sha256": "7c1de67a978996c7c5bf259b091adba449080d433fdb91f5807df1dc9199d49e",
-      "size": 34641878,
-      "url": "pkg/1.0.1.payload.enc"
+      "sha256": "81e2151debdea5f092cbb7f36f7b7952865cfa173e4ffa080c7046509c2dfb66",
+      "size": 38551729,
+      "url": "pkg/1.0.2.payload.enc"
     },
-    "released_at": "2026-12-16T13:57:45Z",
-    "version": "1.0.1"
+    "released_at": "2026-12-17T07:57:16Z",
+    "version": "1.0.2"
   },
   "product": "efm-etabs-2019",
-  "revoked_ids": [],
+  "revoked_ids": [
+    "393b445b31"
+  ],
   "schema": 1
 }
