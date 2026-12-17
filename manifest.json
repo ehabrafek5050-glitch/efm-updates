@@ -1,18 +1,18 @@
 {
   "channel": "stable",
-  "generated_at": 1797495854,
-  "generated_at_iso": "2026-12-17T08:24:14Z",
+  "generated_at": 1797496550,
+  "generated_at_iso": "2026-12-17T08:35:50Z",
   "latest": {
     "mandatory": false,
     "min_version": "1.0.0",
-    "notes": "Simplified professional Model Preview: one Edit/Move tool with direct dragging (move elements, drag vertices and edge midpoints, right-click to delete points), per-pattern load layers, all elements drawn with real sections, rectangle draw mode, undo/redo and keyboard shortcuts.",
+    "notes": "Professional Model Preview: load layers separated per pattern and type (Dead/Live area/line/point independently), columns drawn with real sections, object snap (endpoint/midpoint/center/intersection/nearest/grid) with markers, one-tool direct editing (move, reshape, add/delete edge points, endpoint drags), DXF plan import with per-layer mapping to slabs/openings/beams/walls/columns and loads.",
     "package": {
-      "sha256": "19387ffada0bf909f8d815e11e296eba3f2b02587ce3813453b75ffc81fcdb5a",
-      "size": 38572614,
-      "url": "pkg/1.0.4.payload.enc"
+      "sha256": "c5910c25367b76a3a852f28002a0c47554959ebbfe153867e1bdb7135a2bb26a",
+      "size": 38598519,
+      "url": "pkg/1.0.5.payload.enc"
     },
-    "released_at": "2026-12-17T08:24:14Z",
-    "version": "1.0.4"
+    "released_at": "2026-12-17T08:35:50Z",
+    "version": "1.0.5"
   },
   "product": "efm-etabs-2019",
   "revoked_ids": [],
