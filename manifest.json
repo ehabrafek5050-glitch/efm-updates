@@ -1,18 +1,18 @@
 {
   "channel": "stable",
-  "generated_at": 1797575604,
-  "generated_at_iso": "2026-12-18T06:33:24Z",
+  "generated_at": 1797591762,
+  "generated_at_iso": "2026-12-18T11:02:42Z",
   "latest": {
     "mandatory": false,
     "min_version": "1.0.0",
-    "notes": "واجهة احترافية جديدة، دعم DXF Blocks، تحديد سماكة البلاطة بالملليمتر أثناء الاستيراد لكل Layer، التعرف على EVOS-ZONE كبلاطة، وتحسين دقة القطاعات المقاسة ومنع العناصر التالفة.",
+    "notes": "New interface with top navigation bar and splash screen. Fixed Model Preview freezing. Separate Select/Move tools with AutoCAD-style selection box (Window/Crossing). New Display settings menu to control element visibility, on-plan properties and colors. Element properties shown on plan. Double-click draw tools for their options. New Validation & Reports page.",
     "package": {
-      "sha256": "20a01fdd71622cfbbd24d12897b8f8e210475213b298580bf4dbbdb6a0cc81bd",
-      "size": 30452954,
-      "url": "pkg/1.4.0.payload.enc"
+      "sha256": "71e922c8e3122ba2e4b3159fcccc95e341acbaef29331b58b2b0fe36d794c390",
+      "size": 30487706,
+      "url": "pkg/1.5.0.payload.enc"
     },
-    "released_at": "2026-12-18T06:33:23Z",
-    "version": "1.4.0"
+    "released_at": "2026-12-18T11:02:41Z",
+    "version": "1.5.0"
   },
   "product": "efm-etabs-2019",
   "revoked_ids": [],
