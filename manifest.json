@@ -1,18 +1,18 @@
 {
   "channel": "stable",
-  "generated_at": 1797570627,
-  "generated_at_iso": "2026-12-18T05:10:27Z",
+  "generated_at": 1797571086,
+  "generated_at_iso": "2026-12-18T05:18:06Z",
   "latest": {
     "mandatory": false,
     "min_version": "1.0.0",
-    "notes": "Modern interface (dark side navigation, refreshed colors, two-row defaults bar that fits smaller windows) with multi-selection in Model Preview (Ctrl+click, Shift+drag box select, Ctrl+A) and bulk area loads: apply one pattern+value to many selected slabs/openings at once, or batch-click several areas into the same pattern with the Area Load tool.",
+    "notes": "Modern interface (dark side navigation, refreshed colors) with multi-selection in Model Preview (Ctrl+click, Shift+drag box select, Ctrl+A, tree multi-select) and bulk area loads: apply one pattern+value to many selected slabs/openings at once, or batch-click several areas into the same pattern with the Area Load tool. Polish: counts line has its own row, defaults bar split into two rows.",
     "package": {
-      "sha256": "c9ac84ae09cbc1e7b4e2e6d37ad11a23781ee08754dd12c1b08d63cd5e492c4d",
-      "size": 38628980,
-      "url": "pkg/1.3.2.payload.enc"
+      "sha256": "41331cb57061e0a07469907eb446ae5ea65bf6efa459344de577dcf785a6025b",
+      "size": 38626147,
+      "url": "pkg/1.3.3.payload.enc"
     },
-    "released_at": "2026-12-18T05:10:27Z",
-    "version": "1.3.2"
+    "released_at": "2026-12-18T05:18:06Z",
+    "version": "1.3.3"
   },
   "product": "efm-etabs-2019",
   "revoked_ids": [],
