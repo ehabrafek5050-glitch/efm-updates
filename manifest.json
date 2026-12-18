@@ -1,18 +1,18 @@
 {
   "channel": "stable",
-  "generated_at": 1797566912,
-  "generated_at_iso": "2026-12-18T04:08:32Z",
+  "generated_at": 1797568839,
+  "generated_at_iso": "2026-12-18T04:40:39Z",
   "latest": {
-    "mandatory": true,
-    "min_version": "1.1.0",
-    "notes": "",
+    "mandatory": false,
+    "min_version": "1.0.0",
+    "notes": "DXF import fixes: auto-detect drawing units when the DXF header is wrong (prevents 25x overscaled models that make RAM meshing hang), columns measured from their real closed-polyline profiles with correct orientation, walls/beams from closed profiles as single centerline elements with real thickness/width, bulge arcs and splines preserved, chained line loops supported.",
     "package": {
-      "sha256": "9dae7e5777af929e99f617b35578dcc8a07f9239c28868ae12ae32306c86f997",
-      "size": 38610242,
-      "url": "pkg/1.2.0.payload.enc"
+      "sha256": "96f88e3b0e6613d6d06311bbbe3cb87b5abcf0726142bd4272f0f965645dd6f2",
+      "size": 38615437,
+      "url": "pkg/1.2.1.payload.enc"
     },
-    "released_at": "2026-12-18T04:06:57Z",
-    "version": "1.2.0"
+    "released_at": "2026-12-18T04:40:39Z",
+    "version": "1.2.1"
   },
   "product": "efm-etabs-2019",
   "revoked_ids": [],
