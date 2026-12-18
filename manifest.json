@@ -1,18 +1,18 @@
 {
   "channel": "stable",
-  "generated_at": 1797591762,
-  "generated_at_iso": "2026-12-18T11:02:42Z",
+  "generated_at": 1797623407,
+  "generated_at_iso": "2026-12-18T19:50:07Z",
   "latest": {
     "mandatory": false,
-    "min_version": "1.0.0",
-    "notes": "New interface with top navigation bar and splash screen. Fixed Model Preview freezing. Separate Select/Move tools with AutoCAD-style selection box (Window/Crossing). New Display settings menu to control element visibility, on-plan properties and colors. Element properties shown on plan. Double-click draw tools for their options. New Validation & Reports page.",
+    "min_version": "1.5.0",
+    "notes": "Design strips generation (ACI 318-19 / Eurocode 2, PT and RC) with manual support-line drawing and DXF export. Corrected area/line/point load signs from ETABS and SAFE with per-pattern load totals in the conversion report. EFM project save/open (.efm). One-Click Model Check with validation report. Scrollable Home page.",
     "package": {
-      "sha256": "71e922c8e3122ba2e4b3159fcccc95e341acbaef29331b58b2b0fe36d794c390",
-      "size": 30487706,
-      "url": "pkg/1.5.0.payload.enc"
+      "sha256": "907ad99ab390d1fb0a82f1f859b397f7d60e2a2165c984a24e6fc8d27fa5852e",
+      "size": 30608609,
+      "url": "pkg/1.6.0.payload.enc"
     },
-    "released_at": "2026-12-18T11:02:41Z",
-    "version": "1.5.0"
+    "released_at": "2026-12-18T19:49:54Z",
+    "version": "1.6.0"
   },
   "product": "efm-etabs-2019",
   "revoked_ids": [],
