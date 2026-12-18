@@ -1,18 +1,18 @@
 {
   "channel": "stable",
-  "generated_at": 1797496816,
-  "generated_at_iso": "2026-12-17T08:40:16Z",
+  "generated_at": 1797566912,
+  "generated_at_iso": "2026-12-18T04:08:32Z",
   "latest": {
-    "mandatory": false,
-    "min_version": "1.0.0",
-    "notes": "Professional interface redesign: vertical tool rail, side Layers/Object Snap panels, one-tool direct editing (move/reshape/add/delete points, endpoint drags), per-pattern load layers with real sections for columns/beams/walls, and DXF plan import with per-layer mapping including slab thickness and section sizes.",
+    "mandatory": true,
+    "min_version": "1.1.0",
+    "notes": "",
     "package": {
-      "sha256": "3c7a18ad5f30dae9080e39b22f32453970c4c6c32e477a9223de71f01246f0ea",
-      "size": 38602250,
-      "url": "pkg/1.1.0.payload.enc"
+      "sha256": "9dae7e5777af929e99f617b35578dcc8a07f9239c28868ae12ae32306c86f997",
+      "size": 38610242,
+      "url": "pkg/1.2.0.payload.enc"
     },
-    "released_at": "2026-12-17T08:40:16Z",
-    "version": "1.1.0"
+    "released_at": "2026-12-18T04:06:57Z",
+    "version": "1.2.0"
   },
   "product": "efm-etabs-2019",
   "revoked_ids": [],
