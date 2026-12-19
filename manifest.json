@@ -1,18 +1,18 @@
 {
   "channel": "stable",
-  "generated_at": 1797623407,
-  "generated_at_iso": "2026-12-18T19:50:07Z",
+  "generated_at": 1797711503,
+  "generated_at_iso": "2026-12-19T20:18:23Z",
   "latest": {
-    "mandatory": false,
-    "min_version": "1.5.0",
-    "notes": "Design strips generation (ACI 318-19 / Eurocode 2, PT and RC) with manual support-line drawing and DXF export. Corrected area/line/point load signs from ETABS and SAFE with per-pattern load totals in the conversion report. EFM project save/open (.efm). One-Click Model Check with validation report. Scrollable Home page.",
+    "mandatory": true,
+    "min_version": "1.6.0",
+    "notes": "Protected native build. Same features as 1.6.0 with hardened code protection.",
     "package": {
-      "sha256": "907ad99ab390d1fb0a82f1f859b397f7d60e2a2165c984a24e6fc8d27fa5852e",
-      "size": 30608609,
-      "url": "pkg/1.6.0.payload.enc"
+      "sha256": "c17b1153db88d79eed8f079c0d88f02208b175d50431241ca04b45f4473477a6",
+      "size": 32314170,
+      "url": "pkg/1.6.1.payload.enc"
     },
-    "released_at": "2026-12-18T19:49:54Z",
-    "version": "1.6.0"
+    "released_at": "2026-12-19T20:18:23Z",
+    "version": "1.6.1"
   },
   "product": "efm-etabs-2019",
   "revoked_ids": [],
