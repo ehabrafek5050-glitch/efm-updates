@@ -1,17 +1,17 @@
 {
   "channel": "stable",
-  "generated_at": 1797711503,
-  "generated_at_iso": "2026-12-19T20:18:23Z",
+  "generated_at": 1797711728,
+  "generated_at_iso": "2026-12-19T20:22:08Z",
   "latest": {
     "mandatory": true,
-    "min_version": "1.6.0",
-    "notes": "Protected native build. Same features as 1.6.0 with hardened code protection.",
+    "min_version": "1.0.0",
+    "notes": "",
     "package": {
-      "sha256": "c17b1153db88d79eed8f079c0d88f02208b175d50431241ca04b45f4473477a6",
+      "sha256": "f0a17dc41a0bc7bd183f4ae40ab725fc8f3f9200de99db6556462d8a9e7f848c",
       "size": 32314170,
       "url": "pkg/1.6.1.payload.enc"
     },
-    "released_at": "2026-12-19T20:18:23Z",
+    "released_at": "2026-12-19T20:22:06Z",
     "version": "1.6.1"
   },
   "product": "efm-etabs-2019",
