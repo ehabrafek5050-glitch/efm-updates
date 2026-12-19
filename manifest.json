@@ -1,18 +1,18 @@
 {
   "channel": "stable",
-  "generated_at": 1797714087,
-  "generated_at_iso": "2026-12-19T21:01:27Z",
+  "generated_at": 1797714659,
+  "generated_at_iso": "2026-12-19T21:10:59Z",
   "latest": {
-    "mandatory": true,
-    "min_version": "1.0.0",
+    "mandatory": false,
+    "min_version": "",
     "notes": "",
     "package": {
-      "sha256": "9fcfe971dcbef1454e45348b8fa530b8d220e11f83bb60af18d20bfb2304edd9",
-      "size": 32323327,
-      "url": "pkg/1.6.3.payload.enc"
+      "sha256": "9ee2d725c270bb507a1cf0f2ea45d04fb93f58b152d6f2e5e920249a73a30db8",
+      "size": 32323225,
+      "url": "pkg/1.6.4.payload.enc"
     },
-    "released_at": "2026-12-19T21:01:27Z",
-    "version": "1.6.3"
+    "released_at": "2026-12-19T21:10:59Z",
+    "version": "1.6.4"
   },
   "product": "efm-etabs-2019",
   "revoked_ids": [],
